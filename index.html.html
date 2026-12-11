@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Horarios Familia · Base Caseros</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #f1f5f9;
+      color: #0f172a;
+      padding: 18px 14px 36px;
+      line-height: 1.4;
+    }
+    .wrap { max-width: 560px; margin: 0 auto; }
+    .hero {
+      background: #0f172a;
+      color: #ffffff;
+      border-radius: 18px;
+      padding: 20px;
+      margin-bottom: 14px;
+    }
+    .hero h1 { font-size: 1.35rem; font-weight: 800; margin-bottom: 4px; }
+    .hero p { font-size: 0.9rem; color: #cbd5e1; }
+    .note-box {
+      background: #e0f2fe;
+      border: 1px solid #7dd3fc;
+      color: #0c4a6e;
+      border-radius: 14px;
+      padding: 12px 14px;
+      font-size: 0.88rem;
+      margin-bottom: 14px;
+    }
+    .day-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 15px 16px;
+      margin-bottom: 10px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+    }
+    .day-card.franco {
+      background: #ecfdf5;
+      border-color: #6ee7b7;
+    }
+    .top-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .day-name { font-size: 1.12rem; font-weight: 800; }
+    .pill {
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #e2e8f0;
+      color: #1e293b;
+    }
+    .day-card.franco .pill {
+      background: #10b981;
+      color: #ffffff;
+    }
+    .hours {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 10px 12px;
+      margin-bottom: 8px;
+    }
+    .h-lbl { font-size: 0.72rem; text-transform: uppercase; color: #64748b; font-weight: 700; }
+    .h-val { font-size: 1.3rem; font-weight: 800; color: #0f172a; }
+    .route { font-size: 0.88rem; color: #334155; }
+    .franco-msg { font-size: 0.95rem; font-weight: 700; color: #065f46; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <h1>Mis Días y Horarios · Base Caseros</h1>
+      <p>Rotación semanal de referencia para compartir en familia</p>
+    </div>
+
+    <div class="note-box">
+      <strong>Francos fijos:</strong> Martes y Miércoles. Los horarios de abajo son los habituales de cada día (en feriados pueden variar un poco).
+    </div>
+
+    <div class="day-card">
+      <div class="top-line"><span class="day-name">Jueves</span><span class="pill">Trabajo</span></div>
+      <div class="hours">
+        <div><div class="h-lbl">Entro</div><div class="h-val">13:45</div></div>
+        <div><div class="h-lbl">Salgo</div><div class="h-val">20:57</div></div>
+      </div>
+      <div class="route">Recorrido habitual: Caseros, Retiro y José C. Paz.</div>
+    </div>
+
+    <div class="day-card">
+      <div class="top-line"><span class="day-name">Viernes</span><span class="pill">Trabajo</span></div>
+      <div class="hours">
+        <div><div class="h-lbl">Entro</div><div class="h-val">13:40</div></div>
+        <div><div class="h-lbl">Salgo</div><div class="h-val">20:52</div></div>
+      </div>
+      <div class="route">Recorrido habitual: Caseros, Retiro y José C. Paz.</div>
+    </div>
+
+    <div class="day-card">
+      <div class="top-line"><span class="day-name">Sábado</span><span class="pill">Trabajo</span></div>
+      <div class="hours">
+        <div><div class="h-lbl">Entro</div><div class="h-val">12:15</div></div>
+        <div><div class="h-lbl">Salgo</div><div class="h-val">19:27</div></div>
+      </div>
+      <div class="route">Recorrido habitual: Caseros, Pilar y Retiro.</div>
+    </div>
+
+    <div class="day-card">
+      <div class="top-line"><span class="day-name">Domingo</span><span class="pill">Trabajo</span></div>
+      <div class="hours">
+        <div><div class="h-lbl">Entro</div><div class="h-val">12:00</div></div>
+        <div><div class="h-lbl">Salgo</div><div class="h-val">19:12</div></div>
+      </div>
+      <div class="route">Recorrido habitual: Caseros, Pilar y Retiro.</div>
+    </div>
+
+    <div class="day-card">
+      <div class="top-line"><span class="day-name">Lunes</span><span class="pill">Trabajo</span></div>
+      <div class="hours">
+        <div><div class="h-lbl">Entro</div><div class="h-val">11:00</div></div>
+        <div><div class="h-lbl">Salgo</div><div class="h-val">18:12</div></div>
+      </div>
+      <div class="route">Recorrido habitual: Caseros, Retiro y José C. Paz.</div>
+    </div>
+
+    <div class="day-card franco">
+      <div class="top-line"><span class="day-name">Martes</span><span class="pill">Franco</span></div>
+      <div class="franco-msg">Día libre (no trabajo).</div>
+    </div>
+
+    <div class="day-card franco">
+      <div class="top-line"><span class="day-name">Miércoles</span><span class="pill">Franco</span></div>
+      <div class="franco-msg">Día libre (no trabajo).</div>
+    </div>
+  </div>
+</body>
+</html>
